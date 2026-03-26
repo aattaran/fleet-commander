@@ -1,0 +1,10 @@
+{
+  "name": "fleet-commander",
+  "description": "Interactive agent fleet builder — pick roles, models, and effort levels, then dispatch coordinated agent teams",
+  "version": "1.0.0",
+  "author": { "name": "Jarvis" },
+  "homepage": "https://github.com/your-org/fleet-commander",
+  "repository": "https://github.com/your-org/fleet-commander",
+  "license": "MIT",
+  "keywords": ["agents", "fleet", "parallel", "model-selection", "orchestration"]
+}

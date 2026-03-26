@@ -1,0 +1,13 @@
+{
+  "name": "fleet-commander",
+  "description": "Fleet Commander plugin marketplace",
+  "owner": { "name": "Jarvis" },
+  "plugins": [
+    {
+      "name": "fleet-commander",
+      "description": "Interactive agent fleet builder — pick roles, models, and effort levels, then dispatch coordinated agent teams",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}
